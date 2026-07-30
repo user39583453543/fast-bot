@@ -1,0 +1,21 @@
+{
+  "name": "fast-bot",
+  "version": "1.0.0",
+  "description": "Fast Bot - a personal Discord bot with YouTube/TikTok upload alerts, auto-role, welcome messages, and moderation tools.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy-commands": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "rss-parser": "^3.13.0",
+    "undici": "^6.19.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
